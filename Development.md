@@ -1,1 +1,5 @@
-Welcome to the RugbyIQ wiki!
+Need to be made
+
+class diagrams
+activity diagrams
+
