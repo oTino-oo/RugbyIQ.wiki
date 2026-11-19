@@ -4,3 +4,6 @@ Need to be made
 * activity diagrams (First version done, need feedback for now)
 * Add wireframes 
 * functional and non functional requirements (done)
+
+
+Might need to restructure data structures as the current plan may not have the best Time Complexity. 
